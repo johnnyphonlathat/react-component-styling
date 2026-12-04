@@ -1,4 +1,5 @@
 import "./App.css";
+import Alert from "./components/Alert";
 
 function App() {
   return (
@@ -8,7 +9,25 @@ function App() {
       </div>
       <hr />
       <div className="alert-components-section">
-        {/* Render ตัว Alert 4 แบบ */}
+      <Alert
+        type="error"
+        message="This is error alert box"
+      />
+
+      <Alert
+        type="warning"
+        message="This is warning alert box"
+      />
+
+      <Alert
+        type="info"
+        message="This is an info alert box"
+      />
+
+      <Alert
+        type="success"
+        message="This is a success alert box"
+      />
       </div>
     </div>
   );
